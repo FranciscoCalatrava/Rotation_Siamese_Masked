@@ -1,0 +1,9 @@
+{
+    "PAMAP2": {
+        "num_classes": 12,
+        "num_channels": 6,
+        "sampling_rate": 50,
+        "input_length": 128
+    }           
+
+}

@@ -1,0 +1,24 @@
+name: DenoisingRotationEnv_Test
+version: 1.0
+description: Environment for Rotation Contrastive Learning with PyTorch
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8  # or 12.1 based on your GPU
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - pandas
+  - jupyter
+  - scikit-learn
+  - pip
+  - tensorboard
+  - timm
